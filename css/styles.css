@@ -1,0 +1,267 @@
+/* ===== FUENTES ===== */
+body {
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    background: #fcf4ec;
+
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* TITULOS ELEGANTES */
+h1, .nombre {
+    font-family: 'Playfair Display', serif;
+}
+
+/* ===== HEADER ===== */
+header {
+    position: static;
+    height: 0;
+}
+
+/* ===== LOGO ===== */
+.logo {
+    position: fixed;
+    top: 15px;
+    left: 20px;
+    text-align: center;
+    background: white;
+    padding: 6px 10px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    z-index: 3001;
+}
+
+.logo img {
+    height: 40px;
+    display: block;
+    margin: auto;
+    border-radius: 50%;
+}
+
+.logo:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+.nombre {
+    font-size: 12px;
+    font-weight: 600;
+    color: #000;
+    margin-top: 3px;
+    letter-spacing: 1px;
+}
+
+/* ===== ICONO MENU ===== */
+.menu-icon {
+    position: fixed;
+    top: 25px;
+    right: 20px;
+    font-size: 30px;
+    cursor: pointer;
+    z-index: 3002;
+}
+
+/* ===== MENU ===== */
+nav {
+    display: none;
+    position: fixed;
+    top: 60px;
+    right: 20px;
+    width: 220px;
+    background: #cfa286;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    z-index: 3000;
+}
+
+nav.activo {
+    display: block;
+}
+
+nav a {
+    display: block;
+    margin: 10px 0;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+/* ===== SUBMENU ===== */
+.submenu {
+    display: block; /* SIEMPRE visible */
+    margin-left: 10px;
+    border-left: 2px solid #000;
+    padding-left: 10px;
+}
+
+.submenu a {
+    font-size: 14px;
+    color: #000;
+    margin: 5px 0;
+}   
+
+/* ===== SECCIONES ===== */
+section {
+    padding: 120px 20px 20px 20px;
+    flex: 1;
+    display: none;
+}
+
+/* SOLO INICIO */
+#fotos {
+    display: block;
+}
+
+/* Agrega para ocultar videos por defecto */
+#videos-bbc,
+#videos-marketing,
+#videos-youtube {
+    display: none;
+}
+
+/* ===== GALERIA NORMAL ===== */
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+}
+
+/* ===== GALERIA PINTEREST ===== */
+.galeria-pinterest {
+    column-count: 3;
+    column-gap: 20px;
+    padding: 20px;
+}
+
+.galeria-pinterest img {
+    width: 100%;
+    margin-bottom: 20px;
+    border-radius: 12px;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+
+    /* evita errores visuales */
+    break-inside: avoid;
+    display: block;
+
+    /* animación */
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.6s ease;
+}
+
+/* ===== ELEMENTOS GENERALES (ANIMACIÓN GLOBAL) ===== */
+.galeria img,
+.galeria video,
+.galeria iframe {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.6s ease;
+}
+
+.galeria iframe {
+    aspect-ratio: 16/9;
+    height: auto;
+}
+
+/* ===== CLASE QUE ACTIVA ANIMACIÓN ===== */
+.visible {
+    opacity: 1 !important;
+    transform: translateY(0) !important;
+}
+
+/* ===== EFECTO HOVER ===== */
+.galeria img:hover,
+.galeria video:hover,
+.galeria-pinterest img:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+/* ===== CONTACTO ===== */
+.contacto {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.contacto img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* ===== TEXTO ===== */
+p {
+    font-weight: 400;
+    color: #000;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #C1AA90;
+    color: black;
+}
+
+/* ===== COLABORADORES ===== */
+.colaboradores {
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.colaboradores img {
+    width: 25px;
+    height: 25px;
+    object-fit: cover;
+    border-radius: 6px;
+    opacity: 0.8;
+    transition: 0.3s;
+}
+
+.colaboradores img:hover {
+    transform: scale(1.2);
+    opacity: 1;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .galeria-pinterest {
+        column-count: 2;
+    }
+}
+
+@media (max-width: 480px) {
+    .galeria-pinterest {
+        column-count: 1;
+    }
+}
+
+video {
+    display: block !important;
+    opacity: 1 !important;
+    width: 400px !important;
+    transform: none;
+}
+
+/* ===== ROTACIÓN PARA VIDEOS BBC ===== */
+.galeria video.bbc {
+    transform: rotate(-90deg);
+    width: 250px;  /* Ajusta ancho para landscape */
+    height: 400px; /* Ajusta alto para landscape */
+    object-fit: cover;
+}

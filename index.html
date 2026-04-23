@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Angel fotos</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<header>
+
+    <!-- LOGO -->
+    <div class="logo">
+        <img src="img/logo.png" alt="Logo">
+        <span class="nombre">Angel Fotos</span>
+    </div>
+
+    <!-- MENU -->
+    <div class="menu-icon" onclick="toggleMenu()">☰</div>
+
+    <nav id="menu">
+
+        <!-- FOTOS -->
+        <a href="#" onclick="filtrar('todas')">Fotos</a>
+
+<div class="submenu">
+    <a href="#" onclick="filtrar('modelaje')">Modelaje</a>
+    <a href="#" onclick="filtrar('bbc')">BBC</a>
+    <a href="#" onclick="filtrar('mascotas')">Mascotas</a>
+    <a href="#" onclick="filtrar('comida')">Comida</a>
+    <a href="#" onclick="filtrar('prendas')">Prendas</a>
+    <a href="#" onclick="filtrar('fiestas')">Fiestas</a>
+    <a href="#" onclick="filtrar('biker')">Biker</a>
+</div>
+
+        <!-- VIDEOS -->
+        <a href="#" onclick="mostrarSeccion('videos-bbc')">Videos</a>  <!-- Cambia a mostrar BBC por defecto, o ajusta -->
+
+<div class="submenu">
+    <a href="#" onclick="mostrarSeccion('videos-bbc')">BBC</a>
+    <a href="#" onclick="mostrarSeccion('videos-marketing')">Marketing Digital</a>
+    <a href="#" onclick="mostrarSeccion('videos-youtube')">YouTube</a>  <!-- Agrega si mantienes YouTube -->
+</div>
+
+        <!-- CONTACTO -->
+        <a href="#" onclick="mostrarSeccion('contacto')">Contacto</a>
+
+    </nav>
+
+</header>
+
+<!-- GALERÍA -->
+<section id="fotos">
+    <h1>Galería de Fotos</h1>
+
+    <div class="galeria-pinterest">
+        <img src="img/img1.jpg" class="modelaje">
+        <img src="img/img2.jpg" class="modelaje">
+        <img src="img/img3.jpg" class="modelaje">
+        <img src="img/img4.jpg" class="modelaje">
+        <img src="img/img5.jpg" class="modelaje">
+        <img src="img/img6.jpg" class="modelaje">
+        <img src="img/img7.jpg" class="modelaje">
+
+        <!-- BBC -->
+
+        <img src="img/bbc1.jpg" class="bbc">
+        <img src="img/bbc2.jpg" class="bbc">
+        <img src="img/bbc3.jpg" class="bbc">
+        <img src="img/bbc4.jpg" class="bbc">
+        <img src="img/bbc5.jpg" class="bbc">
+        <img src="img/bbc6.jpg" class="bbc">
+        <img src="img/bbc7.jpg" class="bbc">
+        <img src="img/bbc8.jpg" class="bbc">
+
+        <!-- MASCOTAS -->
+
+        <img src="img/mascota1.jpg" class="mascotas">
+        <img src="img/mascota2.jpg" class="mascotas">
+        <img src="img/mascota3.jpg" class="mascotas">
+        <img src="img/mascota4.jpg" class="mascotas">
+        <img src="img/mascota5.jpg" class="mascotas">
+
+        <!-- COMIDA -->
+
+        <img src="img/comida1.jpg" class="comida">
+        <img src="img/comida2.jpg" class="comida">
+        <img src="img/comida3.jpg" class="comida">
+        <img src="img/comida4.jpg" class="comida">
+        <img src="img/comida5.jpg" class="comida">
+
+
+        <!-- PRENDAS -->
+
+        <img src="img/prendas1.jpg" class="prendas">
+        <img src="img/prendas2.jpg" class="prendas">
+        <img src="img/prendas3.jpg" class="prendas">
+        <img src="img/prendas4.jpg" class="prendas">
+        <img src="img/prendas2.jpg" class="prendas">
+        <img src="img/prendas1.jpg" class="prendas">
+
+
+        <!-- BIKER -->
+        <img src="img/biker1.jpg" class="biker">
+        <img src="img/biker2.jpg" class="biker">
+        <img src="img/biker3.jpg" class="biker">
+        <img src="img/biker4.jpg" class="biker">
+        <img src="img/biker3.jpg" class="biker">
+        <img src="img/biker4.jpg" class="biker">
+        <img src="img/biker1.jpg" class="biker">
+
+    </div>
+</section>
+
+<!-- VIDEOS -->
+<section id="videos">
+    <h1>Videos</h1>
+
+<h2>BBC</h2>
+<div class="galeria">
+
+    <video class="bbc" controls>
+        <source src="films/hor1.mp4" type="video/mp4">
+    </video>
+
+    <video class="bbc" controls>
+        <source src="films/hor2.mp4" type="video/mp4">
+    </video>
+
+    <video class="bbc" controls>
+        <source src="films/hor3.mp4" type="video/mp4">
+    </video>
+
+
+</div>
+
+<h2>Marketing Digital</h2>
+<div class="galeria">
+
+    <video class="marketing" controls>
+        <source src="films/ver1.mp4" type="video/mp4">
+    </video>
+
+    <video class="marketing" controls>
+        <source src="films/ver2.mp4" type="video/mp4">
+    </video>
+
+    <video class="marketing" controls>
+        <source src="films/ver3.mp4" type="video/mp4">
+    </video>
+
+    <video class="marketing" controls>
+        <source src="films/ver4.mp4" type="video/mp4">
+    </video>
+
+</div>
+
+    <h2>YouTube</h2>
+    <div class="galeria">
+        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" allowfullscreen></iframe>
+    </div>
+</section>
+
+<!-- VIDEOS BBC -->
+<section id="videos-bbc">
+    <h1>Videos BBC</h1>
+    <div class="galeria">
+        <video class="bbc" controls>
+            <source src="films/hor1.mp4" type="video/mp4">  <!-- Cambia a hor1.mp4 -->
+        </video>
+        <video class="bbc" controls>
+            <source src="films/hor2.mp4" type="video/mp4">  <!-- Cambia a hor2.mp4 -->
+        </video>
+    </div>
+</section>
+
+<!-- VIDEOS MARKETING DIGITAL -->
+<section id="videos-marketing">
+    <h1>Videos Marketing Digital</h1>
+    <div class="galeria">
+        <video class="marketing" controls>
+            <source src="films/ver1.mp4" type="video/mp4">  <!-- Cambia a ver1.mp4 -->
+        </video>
+        <video class="marketing" controls>
+            <source src="films/ver2.mp4" type="video/mp4">  <!-- Cambia a ver2.mp4 -->
+        </video>
+    </div>
+</section>
+
+<!-- VIDEOS YOUTUBE (si quieres mantenerlo separado o combinar) -->
+<section id="videos-youtube">
+    <h1>Videos YouTube</h1>
+    <div class="galeria">
+        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" allowfullscreen></iframe>
+    </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto">
+    <h1>Contáctanos</h1>
+
+    <div class="contacto">
+        <img src="img/perfil.jpg">
+
+        <div class="info">
+            <p>Hola, soy un fotógrafo apasionado por capturar momentos especiales.</p>
+            <p>Mi numero: 123-456-7890</p>
+            <p>Instagram: @ejemplo_22</p>
+            <p>Email: ejemplo@gmail.com</p>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Mi Galería - Todos los derechos reservados</p>
+
+    <div class="colaboradores">
+        <img src="img/img7.jpg">
+        <img src="img/img8.jpg">
+        <img src="img/img7.jpg">
+        <img src="img/img8.jpg">
+    </div>
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
